@@ -1,3 +1,26 @@
+/* SITE WIDE */
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+/* LOGO */
+.logo {
+    position: sticky;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    max-width: 20%;
+
+    img {
+        object-fit: fill;
+    }
+}
+
+/* PRODUCTS */
 .products {
   display: grid;
   grid-template-columns: auto auto auto;
@@ -12,5 +35,15 @@
     width: 200px;
     font-size: 30px;
     text-align: center;
+    }
+}
+
+/* LOYALTY */
+#loyalty {
+    column-count: 2;
+    max-height: 300px;
+
+    #loyalty_image {
+        width: 50%
     }
 }
