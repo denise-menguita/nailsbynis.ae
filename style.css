@@ -1,0 +1,16 @@
+.products {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 10px;
+
+  div {
+    border: 1px solid black;
+    border-radius: 24px;
+    margin: 10px;
+    padding: 10px;
+    height: 200px;
+    width: 200px;
+    font-size: 30px;
+    text-align: center;
+    }
+}
